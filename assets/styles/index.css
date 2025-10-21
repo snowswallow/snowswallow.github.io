@@ -1,0 +1,468 @@
+/* FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+@font-face {
+  font-family: yaldevi-colombo; /* set name */
+  src: url(/assets/fonts/YaldeviColombo-Medium.woff); /* url of the font */
+}
+
+
+/* GENERAL PAGE STYLES */
+
+html, body{
+  background-color: rgb(94, 150, 126);
+  font-family: "Lexend", sans-serif;
+  line-height: 26px;
+  color: #3a342f;
+  scroll-behavior: smooth;
+}
+
+body{
+  background-image:
+  linear-gradient(rgb(189, 215, 204) 2px, transparent 2px),
+  linear-gradient(90deg, rgba(189, 215, 204) 2px, transparent 2px),
+  linear-gradient(rgba(150,189,172,1) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(150,189,172,1) 1px, transparent 1px);
+  background-size: 200px 200px, 200px 200px, 20px 20px, 20px 20px;
+  background-position: -2px -2px, -2px -2px, -1px -1px, -1px -1px; 
+}
+
+div{
+  scroll-margin: 6.25rem;
+}
+
+p{
+    margin: 1rem 0 0 0;
+}
+
+.gap{
+  gap: 1.5rem;
+}
+
+.box-shadow{
+  box-shadow: 0rem 0rem 0.2rem rgba(56,86,74,0.4);
+}
+
+.dashed{
+  border-top: 0.16rem dashed;
+  opacity: 1;
+}
+
+a{
+  color: #49753F;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+  background-color: #F5F5ED;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+  box-shadow: 0 0.2rem 0.2rem rgba(56,86,74,0.4);
+  /* height: 3.5rem; */
+}  
+
+a.navbar-brand{
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+}
+
+a.navbar-brand::before{
+  content: '';
+  width: 30px;
+  height: 30px;
+  background-image: url("/assets/images/knot.svg");
+  background-size: contain;
+}
+
+.navbar-nav > .nav-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.navbar-nav > .nav-item + li::before{
+  content: '';
+  width: 20px;
+  height: 20px;
+  background-image: url("/assets/images/knot.svg");
+  background-size: contain;
+  margin-right: 1rem;
+  margin-left: 1rem;
+}
+
+
+/* PAPER */
+
+.main-container{
+  background-color: #F5F5ED;
+  margin-top: 4rem;
+  padding: 5rem 16rem;
+}
+
+
+/* EXPLORATIONS */
+
+.explorations{
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  margin: 2rem;
+}
+
+div.boxed{
+  padding: 1.2rem 1.6rem 1rem 6.4rem;
+  text-wrap: nowrap;
+  line-height: 1.8em;
+  width: 85%;
+  color: #3a342f;
+  background-color: #f9f9f6;
+  background-image: 
+    linear-gradient(90deg, transparent 79px, #abced4 79px, #abced4 81px, transparent 81px),
+    linear-gradient(#d5dff1 .1em, transparent .1em);
+  background-size: 100% 1.8em;
+  background-position: center;
+}
+
+#exploration-title{
+  font-weight: 550;
+  padding-top: 0rem;
+  color: #3a342f;
+}
+
+.boxed ul{
+  margin: 0;
+}
+
+/* HEADINGS */
+
+h1{
+  display: inline;
+  font-family: "Lilita One", sans-serif;
+  font-size: 3rem;
+  padding: 6px 0px;
+}
+
+h2 {
+  display: inline-block;
+  font-family: "yaldevi-colombo", sans-serif;
+  font-weight: 500;
+  margin: 1.6rem 0 0 0;
+  color: #49753F;
+  line-height: 0.6;
+  background-color: #f8f6bb;
+}
+
+h3 {
+  font-family: "Permanent marker", cursive;
+  font-weight: 100;
+  line-height: 1.2;
+  font-size: 1.6rem;
+}
+
+/* H1 TAPE */
+h1.heading-cap, h1.heading-cap::before, h1.heading-cap::after {
+  background-color: #CBDC82;  
+}
+
+.heading-cap{
+  position: relative;
+}
+
+.heading-cap::before{
+  position: absolute;
+  content: '';
+  width: 2.5rem;
+  top: 0;
+  bottom: 0;
+  left: -2.5rem;
+  mask-image: url(/assets/images/heading-cap.svg);
+}
+
+.heading-cap::after{
+  transform: rotate(180deg);
+  position: absolute;
+  content: '';
+  width: 2.5rem;
+  top: 0;
+  bottom: 0;
+  right: -2.5rem;
+  -webkit-mask-image: url(/assets/images/heading-cap.svg);
+  mask-image: url(/assets/images/heading-cap.svg);
+  mask-repeat: vertical;
+}
+
+
+/* H2 TAPE */
+
+.highlight-cap{
+  position: relative;
+  background-color: black;
+}
+
+.highlight-cap::before{
+  transform: rotate(180deg);
+  position: absolute;
+  content: '';
+  width: 1rem;
+  top: 0;
+  bottom: 0;
+  left: -1rem;
+  background: url(/assets/images/highlight-cap-aid.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.highlight-cap::after{
+  position: absolute;
+  content: '';
+  width: 1rem;
+  top: 0;
+  bottom: 0;
+  right: -1rem;
+  background: url(/assets/images/highlight-cap-aid.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+
+/* IMAGE STYLES */
+
+.example-image{
+  max-width: 85%;
+  padding: 1rem;
+  background-color: #ffffff;
+}
+
+figure{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 1rem;
+}
+
+.polaroid-image{
+  height: 6cm;
+  width: 4.2cm;
+  object-fit: cover;
+}
+
+.polaroid{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 8.4cm;
+  width: 5.2cm;
+  background-color: #ffffff;
+  padding: 1.6rem 0 0 0 ;
+  border-radius: 0;
+  margin-top: 1rem;
+}
+
+.card-body{
+  padding: 0;
+}
+
+.card{
+  border: 0;
+  position: relative;
+  height: 8.4cm;
+  width: 5.2cm;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.card-front{
+  background-color: white;
+  color: white;
+}
+
+.card-back{
+  top: 0;
+  bottom: 0;
+  transform: rotateY(180deg);
+  padding: 1.6rem;
+}
+
+.cake{
+  background-color: rgb(197, 77, 33);
+  color: white;
+}
+
+.momo{
+  background-color: rgb(241, 190, 51);
+  color: rgb(100, 35, 9);
+}
+
+
+/* FIGCAPTION */
+
+figcaption{
+  text-align: center;
+  background-color: #ECEBB8;
+}
+
+/*
+figcaption::before{
+  background: url(/assets/images/plant.svg);
+  background-size: 22px;
+  color: #000000
+  content: '';
+  padding: 0 0 0 28px;
+  position: relative;
+  top: 3px;
+}
+*/
+.polaroid-caption{
+  background: none;
+  margin: 1rem;
+}
+
+.tape-caption{
+  position: relative;
+}
+
+.tape-caption::before{
+  position: absolute;
+  content: '';
+  width: 2rem;
+  top: 0;
+  bottom: 0;
+  left: -2rem;
+  background: url(/assets/images/caption-cap.svg);
+  background-repeat: vertical;
+}
+
+.tape-caption::after{
+  transform: rotate(180deg);
+  position: absolute;
+  content: '';
+  width: 2rem;
+  top: 0;
+  bottom: 0;
+  right: -2rem;
+  background: url(/assets/images/caption-cap.svg);
+  background-repeat: vertical; 
+}
+
+
+.about{
+  background-color: rgb(250, 250, 243);
+  padding: 2rem 4rem;
+  margin: 0 0 1.6rem 0;
+}
+
+.halftone {
+  background-image: radial-gradient(
+    circle at center,
+    rgba(37, 22, 10, 0.15) 0.1rem,
+    transparent 0
+  );
+  background-size: 1.6rem 1.6rem;
+  background-repeat: round;
+}
+
+.polaroid-flex{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 1rem;
+}
+
+.cat-caption{
+  font-family: "Permanent Marker", cursive;
+  font-weight: 200;
+  font-size: 1.6rem;
+  font-style: normal;
+  color: rgb(248, 133, 61);
+  margin: 1rem;
+}
+
+
+/* MEDIA QUERIES */
+
+@media screen and (prefers-reduced-motion: reduce){
+  html{
+    scroll-behavior: auto;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+
+  .main-container {
+    padding: 2rem 2rem;
+  }
+
+  img {
+    max-width: 100%;
+    padding: 0.6rem;
+  }
+
+  .explorations{
+    margin: 1rem 0 0 0;
+  }
+
+  div.boxed{
+    padding: 1rem 1.6rem;
+    width: 100%;
+    color: #3a342f;
+    background-color: #f9f9f6;
+    background-image: 
+      linear-gradient(#d5dff1 .1em, transparent .1em);
+    background-size: 100% 1.8em;
+    background-position: center;
+  }
+
+  .keyword{
+    display: none;
+  }
+
+  .navbar-nav > .nav-item + li::before{
+    content: none;
+  }
+
+  .navbar-nav > .nav-item {
+    display: block;
+  }
+}
+
+
+  /*
+@media only screen and (max-width: 991px) {
+  .main-container {
+    padding: 4rem 8rem;
+  }
+  div.boxed{
+    padding: 1rem 1.6rem;
+    width: 120%;
+  }
+
+ .boxed{
+    color: #3a342f;
+    background-color: #f9f9f6;
+    background-image: 
+      linear-gradient(#d5dff1 .1em, transparent .1em);
+    background-size: 100% 1.8em;
+    background-position: center;
+  }
+}
+*/
