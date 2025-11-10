@@ -1,6 +1,7 @@
 ---
 layout: layout.njk
 title: Snowswallow - GCSEPod
+folio_footer: true
 ---
 
 <div class="layout">
@@ -48,7 +49,7 @@ title: Snowswallow - GCSEPod
     </figure>
     <figure>
       <img class="example-image box-shadow" src="https://www.shutterstock.com/image-photo/pears-large-group-background-italian-600nw-1957456111.jpg" alt="Close up of green pears">
-      <figcaption class="tape-caption">Green pears</figcaption>
+      <figcaption class="tape-caption">Close up of green pears with some blush marks</figcaption>
     </figure>
   </div>
 
@@ -63,7 +64,6 @@ title: Snowswallow - GCSEPod
       </p>
       <p>
       As there was often a lot of text, I animated characters (inspired by Animal Crossing poses!) and screen wipes to add interest without being overtly distracting. These animations did not have audio feedback.
-      <figure><img class="box-shadow" src="https://www.shutterstock.com/image-photo/pears-large-group-background-italian-600nw-1957456111.jpg" alt="Close up of green pears"></figure>
       </p>
   </div>
 

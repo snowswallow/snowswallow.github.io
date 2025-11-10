@@ -6,3 +6,4 @@ document.querySelectorAll('.cat-card');
     card.classList.toggle('is-flipped');
   });
 });
+
