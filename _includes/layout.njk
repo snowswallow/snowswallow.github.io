@@ -9,7 +9,13 @@
 
 <body class="p-0 m-0 border-0">
   {% include "nav.njk" %}
-  <main class="container main-container">
+  <main>
+    {% if about %}
+      <main class="container">
+    {% endif %}
+    {% if portfolio %}
+      <main class="container main-container">
+    {% endif %}
     {{ content | safe }}
     {% if folio_footer %}
       {% include "folio-footer.njk" %}

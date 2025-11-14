@@ -2,6 +2,7 @@
 layout: layout.njk
 title: Snowswallow - GCSEPod
 folio_footer: true
+portfolio: true
 ---
 
 <div class="layout">

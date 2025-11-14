@@ -9,6 +9,7 @@
   font-family: yaldevi-colombo; /* set name */
   src: url(/assets/fonts/YaldeviColombo-Medium.woff); /* url of the font */
 }
+@import url('https://fonts.googleapis.com/css2?family=Cutive+Mono&display=swap');
 
 
 /* GENERAL PAGE STYLES */
@@ -44,6 +45,10 @@ p{
     margin: 1rem 0 0 0;
 }
 
+ul{
+  margin: 0;
+}
+
 .gap{
   gap: 1.5rem;
 }
@@ -64,11 +69,19 @@ a{
 @mixin dotted {
   background-image: radial-gradient(
     circle at center,
-    rgba(37, 22, 10, 0.15) 0.1rem,
+    rgba(37, 22, 10, 0.08) 0.1rem,
     transparent 0
   );
   background-size: 1.6rem 1.6rem;
   background-repeat: round;
+}
+
+@mixin checks {
+  background-color: #eee;
+  background-image: linear-gradient(45deg, rgba(243, 237, 237, 0.5) 25%, transparent 25%, transparent 75%, rgba(243, 237, 237, 0.5) 75%, rgba(243, 237, 237, 0.5)),
+  linear-gradient(45deg, rgba(243, 237, 237, 0.5) 25%, transparent 25%, transparent 75%, rgba(243, 240, 237, 0.5) 75%, rgba(243, 237, 237, 0.5));
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
 }
 
 .logo{
@@ -109,6 +122,14 @@ a{
 }
 
 .contact{
+  @include checks;
+  margin: auto;
+  margin-top: 4rem;
+  max-width: 400px;
+  min-height: 400px;
+  padding: 5rem 4rem;
+  text-align: center;
+  background-color: rgb(247, 225, 206);
 }
 
 .questions{
@@ -173,7 +194,6 @@ a.navbar-brand::before{
 /* PAPER */
 
 .main-container{
-  // flex: 1;
   background-color: #F5F5ED;
   margin-top: 4rem;
   padding: 5rem 16rem;
@@ -190,7 +210,7 @@ a.navbar-brand::before{
 }
 
 div.boxed{
-  padding: 1.2rem 1.6rem 1rem 6.4rem;
+  padding: 1.6rem 1.6rem 1.6rem 7.4rem;
   text-wrap: nowrap;
   line-height: 1.8em;
   width: 85%;
@@ -219,13 +239,10 @@ div.boxed{
 
 #exploration-title{
   font-weight: 550;
-  padding-top: 0rem;
+  padding: 0rem;
   color: #3a342f;
 }
 
-.boxed ul{
-  margin: 0;
-}
 
 /* HEADINGS */
 
@@ -479,11 +496,64 @@ figcaption::before{
   @include dotted;
   background-color: rgb(245, 228, 231);
   padding: 2rem 3.5rem;
-  margin: 0 0 1.6rem 0;
+  margin: 4rem 12rem 1rem 12rem;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10rem;
+}
+
+.skills-box{
+  @include checks;
+  background-color: rgb(209, 213, 246);
+  padding: 2rem 1rem;
+  margin: 3rem 12rem 1rem 12rem;
+}
+
+.skills ul, .software ul{
+  padding: 0;
+}
+
+.skills ul li{
+  list-style: none;
+  background: rgb(254, 235, 199);
+  padding: 1rem 2rem 1rem 3.5rem;
+  margin: 0.5rem 8.5rem 0.5rem 6rem;
+  font-family: "Yaldevi-colombo", "sans-serif";
+  font-size: 1.4rem;
+}
+
+.software ul li{
+  list-style: none;
+  background: rgb(170, 242, 235);
+  padding: 1rem 2rem 1rem 3.5rem;
+  margin: 0.5rem 6rem 0.5rem 8.5rem;
+  font-family: "Yaldevi-colombo", "sans-serif";
+  font-size: 1.4rem;
+}
+
+.gander{
+  margin: 2rem 12rem 4rem 12rem;
+}
+
+@mixin retro-label{
+  display: inline-block;
+  color: white;
+  font-family: "Cutive Mono", monospace;
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 1.6rem;
+  padding: 0.5rem 1.6rem;
+}
+
+$retro-blue: rgb(19, 48, 127);
+$retro-red: rgb(143, 23, 23);
+$retro-green: rgb(10, 77, 30);
+$retro-black: rgb(58, 52, 47);
+
+.gander-title {
+  @include retro-label;
+  background-color: $retro-blue;
+  rotate: -1deg;
 }
 
 .hidden{
@@ -493,7 +563,8 @@ figcaption::before{
 .polaroid-flex{
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
+  column-gap: 2rem;
   row-gap: 1.2rem;
 }
 
