@@ -1,18 +1,24 @@
 .about{
   @include dotted;
   background-color: mistyrose;
-  padding: 2rem 3.5rem;
-  margin: 4rem 12rem 1rem 12rem;
+  max-width: 900px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 1rem 1rem 2rem 1rem;
+  @include media-breakpoint-up(sm) {
+    padding: 1.5rem 2rem 2rem 2rem;
+  }
 }
 
 .double-border {
   border-color: $retro-red;
   border-style: double;
-  padding: 4rem 5rem 2rem 5rem;
-  margin: 2.4rem 0 1rem 0;
+  margin: 2.4rem 0 0rem 0;
+  padding: 2rem 1rem;
+  @include media-breakpoint-up(sm) {
+    padding: 5rem 4.5rem 4.5rem 4.5rem;
+  }
 }
 
 .about-content {
@@ -36,8 +42,35 @@
 .skills-box{
   @include checks;
   background-color: rgb(217, 220, 242);
-  padding: 2rem 1rem;
-  margin: 3rem 12rem 1rem 12rem;
+  padding: 2rem;
+  max-width: 900px;
+  & > div {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: stretch;
+    @include media-breakpoint-up(md) {
+      & {
+        padding: 2rem 8rem;
+      }
+    }
+  }
+}
+
+.skills {
+  @include media-breakpoint-up(md) {
+    & {
+      align-self: flex-start;
+    }
+  }
+}
+
+.software {
+  @include media-breakpoint-up(md) {
+    & {
+      align-self: flex-end;
+    }
+  }
 }
 
 .skills ul, .software ul{
@@ -47,23 +80,33 @@
 .skills ul li{
   list-style: none;
   background: rgb(254, 235, 199);
-  padding: 1rem 2rem 1rem 3.5rem;
-  margin: 0.5rem 8.5rem 0.5rem 6rem;
   font-family: "Yaldevi-colombo", "sans-serif";
   font-size: 1.4rem;
+  padding: 1rem 2rem;
+  margin: 0 0 0.5rem 0;
+  @include media-breakpoint-up(md) {
+    & {
+      min-width: 400px;
+    }
+  }
 }
 
 .software ul li{
   list-style: none;
   background: rgb(170, 242, 235);
-  padding: 1rem 2rem 1rem 3.5rem;
-  margin: 0.5rem 6rem 0.5rem 8.5rem;
   font-family: "Yaldevi-colombo", "sans-serif";
   font-size: 1.4rem;
+  padding: 1rem 2rem;
+  margin: 0 0 0.5rem 0;
+  @include media-breakpoint-up(md) {
+    & {
+      min-width: 400px;
+    }
+  }
 }
 
 .gander{
-  margin: 2rem 12rem 4rem 12rem;
+  max-width: 900px;
 }
 
 .gander-title {

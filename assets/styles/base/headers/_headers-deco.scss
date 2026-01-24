@@ -1,35 +1,34 @@
-//h1.heading-cap, h1.heading-cap::before, h1.heading-cap::after {
-//  background-color: $tape-green;  
-//}
-
 .heading-cap{
   position: relative;
+  max-width: 80%;
 }
 
-.heading-cap::before{
-  position: absolute;
-  content: '';
-  width: 2.5rem;
-  top: 0;
-  bottom: 0;
-  left: -2.5rem;
-  -webkit-mask-image: url(/assets/images/heading-cap.svg);
-  mask-image: url(/assets/images/heading-cap.svg);
-  mask-repeat: vertical;
-}
+// @include media-breakpoint-up(sm) {
+  .heading-cap::before{
+    position: absolute;
+    content: '';
+    width: 2.5rem;
+    top: 0;
+    bottom: 0;
+    left: -2.5rem;
+    -webkit-mask-image: url(/assets/images/heading-cap.svg);
+    mask-image: url(/assets/images/heading-cap.svg);
+    mask-repeat: vertical;
+  }
 
-.heading-cap::after{
-  transform: rotate(180deg);
-  position: absolute;
-  content: '';
-  width: 2.5rem;
-  top: 0;
-  bottom: 0;
-  right: -2.5rem;
-  -webkit-mask-image: url(/assets/images/heading-cap.svg);
-  mask-image: url(/assets/images/heading-cap.svg);
-  mask-repeat: vertical;
-}
+  .heading-cap::after{
+    transform: rotate(180deg);
+    position: absolute;
+    content: '';
+    width: 2.5rem;
+    top: 0;
+    bottom: 0;
+    right: -2.5rem;
+    -webkit-mask-image: url(/assets/images/heading-cap.svg);
+    mask-image: url(/assets/images/heading-cap.svg);
+    mask-repeat: vertical;
+  }
+// }
 
 
 //h2.highlight-cap, h2.highlight-cap::before, h2.highlight-cap::after {

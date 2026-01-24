@@ -1,14 +1,12 @@
 .footer {
   flex-grow: 1;
-  margin-top: 1.5rem;
-  padding: 1rem 10rem;
+  margin: 1.5rem 0;
 }
 
 .footer-content{
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 1rem;
   font-size: 1rem;
   gap: 1rem;
 }
