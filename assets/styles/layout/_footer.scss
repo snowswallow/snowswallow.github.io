@@ -1,0 +1,31 @@
+.footer {
+  flex-grow: 1;
+  margin-top: 1.5rem;
+  padding: 1rem 10rem;
+}
+
+.footer-content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 1rem;
+  font-size: 1rem;
+  gap: 1rem;
+}
+
+.footnotes1 {
+  display: inline-flex;
+  max-width: 400px;
+  rotate: -1deg;
+  background-color: mistyrose;
+  padding: 1rem 3rem;
+}
+
+.footnotes2 {
+  display: inline-flex;
+  max-width: 400px;
+  rotate: 1deg;
+  background-color: $tape-yellow;
+  padding: 1rem 3rem;
+}
+

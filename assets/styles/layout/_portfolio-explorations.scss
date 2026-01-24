@@ -1,0 +1,40 @@
+#exploration-title{
+  font-weight: 550;
+  padding: 0rem;
+  color: #3a342f;
+}
+
+.explorations{
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  margin: 2rem;
+}
+
+.lined {
+  @include lined;
+  padding: 0.3rem 0;
+  line-height: 1.7rem;
+  color: #3a342f;
+  background-color: $note-white;
+}
+
+div.boxed{
+  padding: 1.6rem 1.6rem 1.6rem 7.4rem;
+  text-wrap: nowrap;
+  line-height: 1.8em;
+  width: 85%;
+  color: #3a342f;
+  background-color: $note-white;
+  background-image: 
+    linear-gradient(90deg, transparent 79px, #abced4 79px, #abced4 81px, transparent 81px),
+    linear-gradient(#d5dff1 .1em, transparent .1em);
+  background-size: 100% 1.8em;
+  background-position: center;
+}
+
+.intro-flex{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

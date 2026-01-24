@@ -1,0 +1,20 @@
+.theme4 {
+
+  h1{
+    color: $retro-blue;
+  }
+  
+  h1.heading-cap, h1.heading-cap::before, h1.heading-cap::after {
+    background-color: $tape-blue;  
+  }
+
+  h2.highlight-cap, h2.highlight-cap::before, h2.highlight-cap::after {
+    background-color: $hl-blue;
+  }
+
+  h2 {
+    color: $retro-blue;
+    background-color: $hl-blue;
+  }
+
+}

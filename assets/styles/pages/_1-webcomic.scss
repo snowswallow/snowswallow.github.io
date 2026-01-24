@@ -1,0 +1,34 @@
+.theme1 {
+
+  h1{
+    color: $retro-green;
+  }
+  
+  h1.heading-cap, h1.heading-cap::before, h1.heading-cap::after {
+    background-color: $tape-green;  
+  }
+
+  h2.highlight-cap, h2.highlight-cap::before, h2.highlight-cap::after {
+    background-color: $hl-green;
+  }
+
+  h2 {
+    color: $retro-green;
+    background-color: $hl-green;
+  
+}
+
+}
+
+.follow {
+  background-color: $note-white;
+  border-style: dashed;
+  border-color: $hl-green;
+  color: $retro-green;
+  text-align: center;
+  font-style: italic;
+  font-family: "Lexend", sans-serif;
+  font-weight: 400;
+  font-size: 1.2rem;
+  padding: 1.6rem 0;
+}

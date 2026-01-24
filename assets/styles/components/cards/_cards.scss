@@ -1,0 +1,48 @@
+.card-body {
+  padding: 0;
+}
+
+.card {
+  border: 0;
+  border-radius: 0;
+  position: relative;
+  height: 8.4cm;
+  width: 5.2cm;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.card-front {
+  background-color: white;
+  color: white;
+}
+
+.card-back {
+  @include dotted;
+  top: 0;
+  bottom: 0;
+  transform: rotateY(180deg);
+  padding: 1.6rem;
+}
+
+.cake {
+  background-color: rgb(197, 77, 33);
+  color: white;
+}
+
+.momo {
+  background-color: rgb(241, 190, 51);
+  color: rgb(100, 35, 9);
+}

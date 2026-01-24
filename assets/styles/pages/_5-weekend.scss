@@ -1,0 +1,32 @@
+.theme5 {
+
+  h1{
+    color: $retro-purple;
+  }
+  
+  h1.heading-cap, h1.heading-cap::before, h1.heading-cap::after {
+    background-color: $tape-purple;  
+  }
+
+  h2.highlight-cap, h2.highlight-cap::before, h2.highlight-cap::after {
+    background-color: $hl-purple;
+  }
+
+  h2 {
+    color: $retro-purple;
+    background-color: $hl-purple;
+  }
+
+}
+
+.quote {
+  rotate: -0.5deg;
+  text-align: center;
+  font-family: "Permanent Marker", cursive;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.4rem;
+  padding: 1.6rem 0;
+  color: $retro-purple;
+  line-height: 0.6;
+}

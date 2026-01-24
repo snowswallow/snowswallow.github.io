@@ -1,0 +1,57 @@
+.example-image{
+  max-width: 85%;
+  //padding: 1rem;
+  background-color: $note-white;
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 1rem;
+}
+
+figcaption {
+  text-align: center;
+  background-color: $masking-tape;
+  padding: 0.4rem;
+}
+
+.tape-caption {
+  position: relative;
+}
+
+.tape-caption::before {
+  position: absolute;
+  content: '';
+  width: 2rem;
+  top: 0;
+  bottom: 0;
+  left: -2rem;
+  background: url(/assets/images/caption-cap.svg);
+  background-repeat: vertical;
+}
+
+.tape-caption::after {
+  transform: rotate(180deg);
+  position: absolute;
+  content: '';
+  width: 2rem;
+  top: 0;
+  bottom: 0;
+  right: -2rem;
+  background: url(/assets/images/caption-cap.svg);
+  background-repeat: vertical; 
+}
+
+.multi-figure-flex {
+  max-width: 800px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  figure {
+    max-width: 400px;
+  }
+}

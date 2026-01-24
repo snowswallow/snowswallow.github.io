@@ -1,0 +1,20 @@
+.theme3 {
+
+  h1{
+    color: $retro-red;
+  }
+  
+  h1.heading-cap, h1.heading-cap::before, h1.heading-cap::after {
+    background-color: $tape-pink;  
+  }
+
+  h2.highlight-cap, h2.highlight-cap::before, h2.highlight-cap::after {
+    background-color: $hl-pink;
+  }
+
+  h2 {
+    color: $retro-red;
+    background-color: $hl-pink;
+  }
+
+}

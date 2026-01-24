@@ -1,0 +1,20 @@
+.theme2 {
+
+  h1{
+    color: $retro-brown;
+  }
+  
+  h1.heading-cap, h1.heading-cap::before, h1.heading-cap::after {
+    background-color: $tape-yellow;  
+  }
+
+  h2.highlight-cap, h2.highlight-cap::before, h2.highlight-cap::after {
+    background-color: $hl-yellow;
+  }
+
+  h2 {
+    color: $retro-brown;
+    background-color: $hl-yellow;
+  }
+
+}

@@ -1,0 +1,44 @@
+@media screen and (prefers-reduced-motion: reduce){
+  html{
+    scroll-behavior: auto;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+
+  // .main-container {
+    // padding: 2rem 2rem;
+  // }
+
+  img {
+    max-width: 100%;
+    padding: 0.6rem;
+  }
+
+  .explorations{
+    margin: 1rem 0 0 0;
+  }
+
+  div.boxed{
+    padding: 1rem 1.6rem;
+    width: 100%;
+    color: #3a342f;
+    background-color: #f9f9f6;
+    background-image: 
+      linear-gradient(#d5dff1 .1em, transparent .1em);
+    background-size: 100% 1.8em;
+    background-position: center;
+  }
+
+  .keyword{
+    display: none;
+  }
+
+  .navbar-nav > .nav-item + li::before{
+    content: none;
+  }
+
+  .navbar-nav > .nav-item {
+    display: block;
+  }
+}

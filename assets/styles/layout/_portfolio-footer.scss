@@ -1,0 +1,23 @@
+.see-more{
+  margin-top: 2rem;
+}
+
+.sticker {
+  height: 8rem;
+  width: 8rem;
+  object-fit: cover;
+  border-radius: 50%;
+  outline: 0.1rem dashed $note-white;
+  outline-offset: -5px;
+  padding: 0;
+}
+
+.stickers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1rem;
+  background-color: $note-white;
+  margin: 0.6em 0;
+}
