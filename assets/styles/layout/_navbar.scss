@@ -1,4 +1,4 @@
-.navbar{
+.navbar {
   background-color: $note-white;
   display: flex;
   justify-content: space-between;
@@ -20,13 +20,14 @@ a.navbar-brand {
   align-items: center;
   display: flex;
   gap: 1rem;
+  color: $brand;
 }
 
 a.navbar-brand::before {
   content: '';
   width: 30px;
   height: 30px;
-  background-image: url("INSERT LINO HERE");
+  background-image: url("/assets/images/seal.png");
   background-size: contain;
 }
 
