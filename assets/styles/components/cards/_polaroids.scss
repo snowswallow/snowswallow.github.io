@@ -1,0 +1,47 @@
+.polaroid-image {
+  height: 6cm;
+  width: 4.2cm;
+  object-fit: cover;
+}
+
+.polaroid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 8.4cm;
+  width: 5.2cm;
+  background-color: #ffffff;
+  padding: 1.6rem 0 0 0 ;
+  border-radius: 0;
+  margin-top: 1rem;
+}
+
+.polaroid-caption {
+  background: none;
+  margin: 1rem;
+}
+
+.polaroid-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 2rem;
+  row-gap: 1.2rem;
+
+  > a:hover {
+    background: none;
+
+    .card-title {
+      background: $link-hover;
+    }
+  }
+}
+
+.cat-caption {
+  font-family: "Permanent Marker", cursive;
+  font-weight: 200;
+  font-size: 1.6rem;
+  font-style: normal;
+  color: rgb(248, 133, 61);
+  margin: 1rem;
+}

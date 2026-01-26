@@ -1,0 +1,36 @@
+@mixin dotted {
+  background-image: radial-gradient(
+    circle at center,
+    rgba(37, 22, 10, 0.08) 0.1rem,
+    transparent 0
+  );
+  background-size: 1.6rem 1.6rem;
+  background-repeat: round;
+}
+
+@mixin checks {
+  background-color: #eee;
+  background-image: linear-gradient(45deg, rgba(243, 237, 237, 0.5) 25%, transparent 25%, transparent 75%, rgba(243, 237, 237, 0.5) 75%, rgba(243, 237, 237, 0.5)),
+  linear-gradient(45deg, rgba(243, 237, 237, 0.5) 25%, transparent 25%, transparent 75%, rgba(243, 240, 237, 0.5) 75%, rgba(243, 237, 237, 0.5));
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
+}
+
+@mixin lined {
+  background-image: 
+    linear-gradient(#ebeae8 .1em, transparent .1em);
+  background-size: 100% 2rem;
+  background-position: top;
+  border-radius: 0 10px 0 0;
+}
+
+
+@mixin retro-label{
+  display: inline-block;
+  color: $note-white;
+  font-family: "Cutive Mono", monospace;
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 1.6rem;
+  padding: 0.5rem 1.6rem;
+}
